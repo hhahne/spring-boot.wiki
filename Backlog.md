@@ -5,5 +5,9 @@ Use BDD type testing to make sure a feature is complete.
 2. Set up a build pipeline (initial build -> acceptance build -> deploy
 3. Get stuff deployed to the cloud (for instance cloud foundry)
 4. Add more use cases (Upload decks via UI as a file, and store as text files)
-
-
+5. Get docker online and build with docker (maven)
+6. Jenkins last pipeline (docker build and probably from Jenkins)
+7. Jenkins docker deploy after successful build.
+8. Check out Kubernetes for advanced Docker compose configuration and also Docker Swarm
+9. Set up a spring boot microservice for externalised config, fetching all config directly from git.
+10. Set up a spring boot microservice for service discovery, so that no hard wiring is necessary.
