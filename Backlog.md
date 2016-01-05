@@ -3,6 +3,7 @@ Use BDD type testing to make sure a feature is complete.
 
 TODO:
 
+1. Make sure the http URL in the angular js files are injected. When running app from docker it won't work since docker uses IP 192... instead of localhost, and the url is hardcoded to localhost.
 2. Set up a build pipeline (initial build -> acceptance build -> deploy
 3. Get stuff deployed to the cloud (for instance cloud foundry or digital ocean)
 4. Add more use cases (Upload decks via UI as a file, and store as text files)
