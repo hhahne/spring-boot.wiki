@@ -10,6 +10,7 @@ TODO:
 7. Jenkins docker deploy after successful build.
 8. Check out Kubernetes for advanced Docker compose configuration and also Docker Swarm
 10. Set up a spring boot microservice for service discovery, so that no hard wiring is necessary.
+11. Set up a bog standard mysql database from docker image, create a database and let stuff be persisted for production profiles (in memory H2 for development)
 
 
 DONE:
